@@ -1,0 +1,76 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+*.so
+*.dylib
+*.dll
+
+# --- Editors / OS ---
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# --- Data / large binaries ---
+*data
+*marigold-v2
+*.ply
+*.glb
+*.obj
+*.npy
+*.npz
+*.exr
+*.h5
+*.hdf5
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.pdf
+
+# --- Images / media ---
+*.png
+*.jpg
+*.jpeg
+*.bmp
+*.gif
+*.tif
+*.tiff
+*.mp4
+
+# --- Archives ---
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.gz
+*.7z
+*.rar
+
+# --- Logs / outputs ---
+*.log
+*.csv
+*.out
+*.err
+output/
+runs/
+wandb/
+tensorboard/
+
+# --- Temp / backup ---
+**/tmp
+**/.restore_backup/
+*.stale
+*.focal
+*.bak
+*.orig
+
